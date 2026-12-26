@@ -27,3 +27,7 @@ Windows sürümü henüz gerçek bir Windows bilgisayarda denenmedi. Açılmazsa
 ## Tuşlar
 
 W A S D yürü, J ve K vur, Boşluk kaç, Q ve E güçler, Esc ara. Oyun kolu da çalışır.
+
+## Takılıyorsa
+
+Esc, Ayarlar, Görüntü sayfasında Kalite ayarını "Hafif" yap. Görüntü neredeyse aynı kalır, oyun hızlanır.
